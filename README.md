@@ -1,9 +1,9 @@
 # ClinicFlow AI v2 — AI Front Desk Platform
 
-An AI-powered appointment management workflow built with **n8n, OpenAI, and Google Workspace**. ClinicFlow helps automate appointment administration for clinics and other appointment-based businesses.
-
 **Status:** In progress...
 The demo video shows the customer booking experience and appointment workflows. Further improvements are planned.
+
+An AI-powered appointment management workflow built with **n8n, OpenAI, and Google Workspace**. ClinicFlow helps automate appointment administration for clinics and other appointment-based businesses.
 
 ## Overview
 
