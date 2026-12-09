@@ -1,8 +1,8 @@
-# ClinicFlow AI v2 – AI Front Desk Platform
+ClinicFlow AI v2 – AI Front Desk Platform
 
 An AI-powered appointment management platform built with **n8n, OpenAI and Google Workspace, designed to automate appointment administration for clinics and other appointment-based businesses.
 
-## Overview
+ Overview
 
 ClinicFlow AI v2 automates key stages of the appointment lifecycle, including new bookings, rescheduling and cancellations.
 
@@ -10,9 +10,9 @@ It combines AI-powered information extraction with business-rule validation and 
 
 The aim is to reduce manual administration, minimise scheduling errors and provide a more consistent booking experience.
 
-## Core Features
+ Core Features
 
-### 1. New Appointment Booking
+1. New Appointment Booking
 - Extracts appointment information from customer submissions using AI.
 - Validates requested dates and times.
 - Rejects appointments in the past.
@@ -23,7 +23,7 @@ The aim is to reduce manual administration, minimise scheduling errors and provi
 - Stores booking information in Google Sheets.
 - Sends confirmation emails to customers and clinic staff.
 
-### 2. Appointment Rescheduling
+2. Appointment Rescheduling
 - Locates existing appointments.
 - Checks availability for the requested time.
 - Updates the Google Calendar event.
@@ -31,7 +31,7 @@ The aim is to reduce manual administration, minimise scheduling errors and provi
 - Updates booking status and modification timestamp.
 - Sends confirmation emails to customers and clinic staff.
 
-### 3. Appointment Cancellation
+3. Appointment Cancellation
 - Locates existing appointments.
 - Removes the associated Google Calendar event.
 - Updates the booking status in Google Sheets.
@@ -39,7 +39,7 @@ The aim is to reduce manual administration, minimise scheduling errors and provi
 - Updates the modification timestamp.
 - Sends cancellation confirmation emails.
 
-## Error Handling and Validation
+Error Handling and Validation
 
 The workflow includes handling for:
 - Requests outside business hours.
@@ -49,7 +49,7 @@ The workflow includes handling for:
 - Appointments that cannot be found.
 - Requested appointment times that are unavailable.
 
-## Workflow Architecture
+Workflow Architecture
 
 The main booking process follows this sequence:
 
@@ -61,7 +61,7 @@ The main booking process follows this sequence:
 6. Booking information is stored in Google Sheets.
 7. Confirmation emails are sent to the customer and clinic.
 
-## Technologies Used
+Technologies Used
 
 | Technology | Purpose |
 
@@ -74,7 +74,7 @@ The main booking process follows this sequence:
 | JavaScript | Workflow logic and data processing |
 | AI Structured Output | Structured AI responses |
 
-## Data Management
+Data Management
 
 The platform stores relevant booking information, including:
 - Customer information.
@@ -85,7 +85,7 @@ The platform stores relevant booking information, including:
 - Last modified timestamp.
 - Cancellation reason.
 
-## Business Value
+Business Value
 
 ClinicFlow AI v2 is designed to:
 - Reduce manual appointment administration.
@@ -95,7 +95,7 @@ ClinicFlow AI v2 is designed to:
 - Keep appointment records synchronised.
 - Free up time for clinic staff.
 
-## Planned Improvements
+Planned Improvements
 
 Potential future enhancements include:
 - SMS appointment reminders.
@@ -105,8 +105,8 @@ Potential future enhancements include:
 - CRM integration.
 - Analytics dashboard.
 
-## Author
+Author
 
-**Jay Majeks**
+Jay Majeks
 
 Built using n8n, OpenAI and Google Workspace integrations.
