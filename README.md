@@ -9,6 +9,13 @@ An AI-powered appointment management workflow built with **n8n, OpenAI, and Goog
 
 ClinicFlow AI v2 supports appointment booking, rescheduling, and cancellation. It uses AI to extract appointment details from customer submissions, then applies business rules and Google Workspace integrations to check availability, update booking records, and send notifications.
 
+## Demo
+
+- Booking :
+- Rescheduling :
+- Cancellation :
+- Validation : 
+
 ## Screenshots
 
 ### Front desk interface
