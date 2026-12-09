@@ -14,7 +14,7 @@ https://github.com/Jay2000M/ClinicFlow/blob/main/screenshots/ai-front-desk-inter
 
 ### Appointment workflow
 
-![ClinicFlow appointment workflow](screenshots/REPLACE-WITH-WORKFLOW-FILENAME.png)
+https://github.com/Jay2000M/ClinicFlow/blob/main/screenshots/appointment-booking-workflow.png
 
 ## Core features
 
