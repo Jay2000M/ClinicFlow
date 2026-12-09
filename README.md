@@ -12,9 +12,8 @@ ClinicFlow AI v2 supports appointment booking, rescheduling, and cancellation. I
 ## Demo
 
 - Booking : https://drive.google.com/file/d/1AEM6T3JWmjrSL3pFMybJMUeKen5UO2Eg/view?usp=sharing
-- Rescheduling :
-- Cancellation :
-- Validation : 
+- Rescheduling : https://drive.google.com/file/d/1xp-aUQqrLYqRYf5YP0JP9Qm-ShxPqXk_/view?usp=sharing
+- Cancellation : https://drive.google.com/file/d/1Jp3zF6KHFKP0w_speJg1pt1k-0nGUgvp/view?usp=sharing
 
 ## Screenshots
 
