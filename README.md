@@ -2,6 +2,9 @@
 
 An AI-powered appointment management workflow built with **n8n, OpenAI, and Google Workspace**. ClinicFlow helps automate appointment administration for clinics and other appointment-based businesses.
 
+## Status: In progress...
+The demo video shows the customer booking experience and appointment workflows. Further improvements are planned.
+
 ## Overview
 
 ClinicFlow AI v2 supports appointment booking, rescheduling, and cancellation. It uses AI to extract appointment details from customer submissions, then applies business rules and Google Workspace integrations to check availability, update booking records, and send notifications.
