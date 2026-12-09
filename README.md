@@ -66,7 +66,15 @@ The workflow handles requests that are outside business hours, fall on holiday c
 
 ## Booking data
 
-Booking records can include customer and appointment details, preferred practitioner, calendar event information, booking status, modification timestamp, and cancellation reason.
+ClinicFlow stores, manage and updates appointments in Google sheets:
+
+- Customer contact details
+- Appointment date, time, and treatment
+- Preferred practitioner
+- Booking status
+- Google Calendar Events
+- Last updated
+- Cancellation 
 
 Use **fictional data** in screenshots and demonstrations. Do not commit real customer or patient information, passwords, or API keys.
 
