@@ -76,7 +76,6 @@ ClinicFlow stores, manage and updates appointments in Google sheets:
 - Last updated
 - Cancellation 
 
-Use **fictional data** in screenshots and demonstrations. Do not commit real customer or patient information, passwords, or API keys.
 
 ## Planned improvements
 
