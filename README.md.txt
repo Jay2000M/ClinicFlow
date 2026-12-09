@@ -1,112 +1,84 @@
-ClinicFlow AI v2 – AI Front Desk Platform
+# ClinicFlow AI v2 — AI Front Desk Platform
 
-An AI-powered appointment management platform built with **n8n, OpenAI and Google Workspace, designed to automate appointment administration for clinics and other appointment-based businesses.
+An AI-powered appointment management workflow built with **n8n, OpenAI, and Google Workspace**. ClinicFlow helps automate appointment administration for clinics and other appointment-based businesses.
 
- Overview
+## Overview
 
-ClinicFlow AI v2 automates key stages of the appointment lifecycle, including new bookings, rescheduling and cancellations.
+ClinicFlow AI v2 supports appointment booking, rescheduling, and cancellation. It uses AI to extract appointment details from customer submissions, then applies business rules and Google Workspace integrations to check availability, update booking records, and send notifications.
 
-It combines AI-powered information extraction with business-rule validation and Google Workspace integrations to manage appointments, maintain booking records and communicate updates to customers and clinic staff.
+## Screenshots
 
-The aim is to reduce manual administration, minimise scheduling errors and provide a more consistent booking experience.
+### Front desk interface
 
- Core Features
+![ClinicFlow AI front desk interface](screenshots/REPLACE-WITH-INTERFACE-FILENAME.png)
 
-1. New Appointment Booking
+### Appointment workflow
+
+![ClinicFlow appointment workflow](screenshots/REPLACE-WITH-WORKFLOW-FILENAME.png)
+
+## Core features
+
+### New appointment booking
+
 - Extracts appointment information from customer submissions using AI.
-- Validates requested dates and times.
-- Rejects appointments in the past.
-- Checks business opening hours and holiday closures.
-- Checks Google Calendar availability.
-- Prevents double bookings.
-- Creates appointments in Google Calendar.
-- Stores booking information in Google Sheets.
+- Validates dates and times, including past dates, opening hours, and holiday closures.
+- Checks Google Calendar availability and prevents double bookings.
+- Creates appointments in Google Calendar and records them in Google Sheets.
 - Sends confirmation emails to customers and clinic staff.
 
-2. Appointment Rescheduling
-- Locates existing appointments.
-- Checks availability for the requested time.
-- Updates the Google Calendar event.
-- Updates the corresponding Google Sheets record.
-- Updates booking status and modification timestamp.
+### Rescheduling
+
+- Finds the existing appointment and checks availability for the requested time.
+- Updates the Google Calendar event and matching Google Sheets record.
+- Updates the booking status and modification timestamp.
 - Sends confirmation emails to customers and clinic staff.
 
-3. Appointment Cancellation
-- Locates existing appointments.
-- Removes the associated Google Calendar event.
-- Updates the booking status in Google Sheets.
-- Records the cancellation reason.
-- Updates the modification timestamp.
-- Sends cancellation confirmation emails.
+### Cancellation
 
-Error Handling and Validation
+- Finds the appointment and removes its Google Calendar event.
+- Updates the booking status in Google Sheets and records the cancellation reason.
+- Updates the modification timestamp and sends cancellation emails.
 
-The workflow includes handling for:
-- Requests outside business hours.
-- Holiday closures.
-- Double-booking attempts.
-- Appointments requested in the past.
-- Appointments that cannot be found.
-- Requested appointment times that are unavailable.
+## Workflow
 
-Workflow Architecture
-
-The main booking process follows this sequence:
-
-1. Customer submits appointment information.
-2. AI processes and structures the submitted information.
-3. Business rules validate the booking request.
+1. A customer submits appointment information.
+2. OpenAI extracts and structures the details.
+3. The workflow checks the request against business rules.
 4. Google Calendar availability is checked.
-5. An appointment is created if the request passes validation.
-6. Booking information is stored in Google Sheets.
-7. Confirmation emails are sent to the customer and clinic.
+5. If the request is valid and the time is available, the appointment is created.
+6. The booking is recorded in Google Sheets.
+7. Confirmation emails are sent.
 
-Technologies Used
+## Validation and error handling
+
+The workflow handles requests that are outside business hours, fall on holiday closures, are in the past, would create a double booking, or refer to an unavailable or unrecognised appointment.
+
+## Technologies
 
 | Technology | Purpose |
-
+|---|---|
 | n8n | Workflow orchestration and automation |
-| OpenAI | AI-powered information extraction |
-| Google Calendar API | Appointment scheduling |
-| Google Sheets | Booking record management |
-| Gmail | Customer and clinic email notifications |
-| HTTP Requests | API communication |
+| OpenAI | Appointment information extraction |
+| Google Calendar API | Availability checks and appointment scheduling |
+| Google Sheets | Booking records |
+| Gmail | Customer and clinic notifications |
 | JavaScript | Workflow logic and data processing |
-| AI Structured Output | Structured AI responses |
 
-Data Management
+## Booking data
 
-The platform stores relevant booking information, including:
-- Customer information.
-- Appointment details and treatment.
-- Preferred practitioner.
-- Google Calendar event ID and link.
-- Booking status.
-- Last modified timestamp.
-- Cancellation reason.
+Booking records can include customer and appointment details, preferred practitioner, calendar event information, booking status, modification timestamp, and cancellation reason.
 
-Business Value
+Use **fictional data** in screenshots and demonstrations. Do not commit real customer or patient information, passwords, or API keys.
 
-ClinicFlow AI v2 is designed to:
-- Reduce manual appointment administration.
-- Minimise scheduling errors.
-- Prevent double bookings.
-- Improve customer communication.
-- Keep appointment records synchronised.
-- Free up time for clinic staff.
+## Planned improvements
 
-Planned Improvements
+- SMS appointment reminders
+- Payment and CRM integrations
+- Multi-location and practitioner-specific scheduling
+- Analytics dashboard
 
-Potential future enhancements include:
-- SMS appointment reminders.
-- Payment integration.
-- Multi-location support.
-- Practitioner-specific scheduling.
-- CRM integration.
-- Analytics dashboard.
+## Author
 
-Author
-
-Jay Majeks
+**Jay Majeks**
 
 Built using n8n, OpenAI and Google Workspace integrations.
