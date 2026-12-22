@@ -27,11 +27,11 @@ https://github.com/Jay2000M/ClinicFlow/blob/main/screenshots/appointment-booking
 
 ## Core features
 
-### New appointment booking
+### Appointment booking
 
 - Extracts appointment information from customer submissions using AI.
 - Validates dates and times, including past dates, opening hours, and holiday closures.
-- Checks Google Calendar availability and prevents double bookings.
+- Checks Google Calendar availability before creating appointments.
 - Creates appointments in Google Calendar and records them in Google Sheets.
 - Sends confirmation emails to customers and clinic staff.
 
