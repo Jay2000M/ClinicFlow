@@ -19,11 +19,11 @@ ClinicFlow AI v2 supports appointment booking, rescheduling, and cancellation. I
 
 ### Front desk interface
 
-https://github.com/Jay2000M/ClinicFlow/blob/main/screenshots/ai-front-desk-interface.png
+https://github.com/TheJayMArc/ClinicFlow/blob/main/screenshots/ai-front-desk-interface.png
 
 ### Appointment workflow
 
-https://github.com/Jay2000M/ClinicFlow/blob/main/screenshots/appointment-booking-workflow.png
+https://github.com/TheJayMArc/ClinicFlow/blob/main/screenshots/appointment-booking-workflow.png
 
 ## Core features
 
